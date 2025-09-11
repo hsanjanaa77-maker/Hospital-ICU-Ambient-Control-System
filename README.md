@@ -1,1 +1,16 @@
 # Hospital-ICU-Ambient-Control-System
+This project is an embedded system designed to monitor and control ambient conditions in hospital ICU rooms. 
+It ensures optimal environmental parameters such as temperature, humidity, and air quality to enhance patient care and staff efficiency.
+
+## Features
+- Real-time sensor monitoring
+- Emergency alert system integration
+- STM32 HAL-based programming
+
+## Technologies Used
+- STM32 microcontroller
+- HAL (Hardware Abstraction Layer)
+- Embedded C
+  
+## Folder Structure
+- `HAL Programming/` — Contains code written using STM32 HAL libraries
