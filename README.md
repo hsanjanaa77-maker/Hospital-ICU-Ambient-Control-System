@@ -12,7 +12,8 @@ It ensures optimal environmental parameters such as temperature, humidity, and a
 - **HAL** (Hardware Abstraction Layer)
 - **Embedded C**
 - **LiquidCrystal I2C (16x2 LCD)** – For displaying real-time sensor values  
-- **DHT11 Sensor** – For temperature and humidity monitoring 
+- **DHT11 Sensor** – For temperature and humidity monitoring
+- **MQ135 Gas Sensor** – For monitoring indoor air quality, detecting gases like CO₂, NH₃, NOx, alcohol, benzene, and smoke
   
 ## Folder Structure
 - `HAL Programming/` — Contains code written using STM32 HAL libraries
