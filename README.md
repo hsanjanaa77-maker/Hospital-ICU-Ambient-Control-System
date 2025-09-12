@@ -8,9 +8,11 @@ It ensures optimal environmental parameters such as temperature, humidity, and a
 - STM32 HAL-based programming
 
 ## Technologies Used
-- STM32 microcontroller
-- HAL (Hardware Abstraction Layer)
-- Embedded C
+- **STM32** microcontroller
+- **HAL** (Hardware Abstraction Layer)
+- **Embedded C**
+- **LiquidCrystal I2C (16x2 LCD)** – For displaying real-time sensor values  
+- **DHT11 Sensor** – For temperature and humidity monitoring 
   
 ## Folder Structure
 - `HAL Programming/` — Contains code written using STM32 HAL libraries
