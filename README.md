@@ -16,8 +16,8 @@ It ensures optimal environmental parameters such as temperature, humidity, and a
 - **MQ135 Gas Sensor** – For monitoring indoor air quality, detecting gases like CO₂, NH₃, NOx, alcohol, benzene, and smoke
 
  ## Usage
-• 	LCD displays temperature, humidity, and gas levels in real time
-• 	Alerts trigger when thresholds are exceeded
+- 	LCD displays temperature, humidity, and gas levels in real time
+-	Alerts trigger when thresholds are exceeded
 
 ## Folder Structure
 - `HAL Programming/` — Contains code written using STM32 HAL libraries
